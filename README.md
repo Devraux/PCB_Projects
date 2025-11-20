@@ -78,3 +78,6 @@ In some cases there are "huge" vias - this is caused by our custom(handmoade) fa
 | <img width="787" height="607" alt="image" src="https://github.com/user-attachments/assets/935c1c0a-2f44-4e3a-bd4f-1001f42d4b7c" /> | <img width="1282" height="591" alt="image" src="https://github.com/user-attachments/assets/785543cb-f5a9-4cd8-9fbb-caf160f872f8" /> |
 |------------------------------------------------------------|-------------------------------------------------------------|
 
+# FPGA extension board - hdmi card with transceivers
+| <img width="1112" height="406" alt="image" src="https://github.com/user-attachments/assets/7db5e503-9cf5-4f54-af8f-d0293ea062c2" /> | <img width="648" height="596" alt="image" src="https://github.com/user-attachments/assets/44e4d602-f0a8-41b8-a1e5-e9dcd40870cd" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
