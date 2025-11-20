@@ -70,3 +70,11 @@ In some cases there are "huge" vias - this is caused by our custom(handmoade) fa
 
 | ![image](https://github.com/user-attachments/assets/40f4aeca-d919-4d7c-83d3-179493d4f305) | ![image](https://github.com/user-attachments/assets/d505b006-6da0-4d3c-b81d-946082fd97fd) |
 |------------------------------------------------------------|-------------------------------------------------------------|
+
+# Precise PT100 mesurement system - increasing ADC resolution using dithering methood
+| <img width="1087" height="466" alt="image" src="https://github.com/user-attachments/assets/e74deac3-9722-409e-8991-dc0937f71b61" /> | <img width="958" height="446" alt="image" src="https://github.com/user-attachments/assets/bda35562-81fd-451d-b48f-78568ecc286a" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
+
+| <img width="787" height="607" alt="image" src="https://github.com/user-attachments/assets/935c1c0a-2f44-4e3a-bd4f-1001f42d4b7c" /> | <img width="1282" height="591" alt="image" src="https://github.com/user-attachments/assets/785543cb-f5a9-4cd8-9fbb-caf160f872f8" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
+
