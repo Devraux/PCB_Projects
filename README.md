@@ -81,3 +81,19 @@ In some cases there are "huge" vias - this is caused by our custom(handmoade) fa
 # FPGA extension board - hdmi card with transceivers
 | <img width="1112" height="406" alt="image" src="https://github.com/user-attachments/assets/7db5e503-9cf5-4f54-af8f-d0293ea062c2" /> | <img width="648" height="596" alt="image" src="https://github.com/user-attachments/assets/44e4d602-f0a8-41b8-a1e5-e9dcd40870cd" /> |
 |------------------------------------------------------------|-------------------------------------------------------------|
+
+# MMIC signal amplifier
+| <img width="1262" height="595" alt="image" src="https://github.com/user-attachments/assets/28d97ad8-6b9b-4da4-856c-500f05ec93bd" /> | <img width="1221" height="678" alt="image" src="https://github.com/user-attachments/assets/248b1024-eb94-4fbe-9b8c-f7a6569134d0" /> | 
+|------------------------------------------------------------|-------------------------------------------------------------|
+
+| <img width="1205" height="586" alt="image" src="https://github.com/user-attachments/assets/9c04c21c-2e91-4723-b5bc-b4481d6dda07" /> | <img width="1190" height="726" alt="image" src="https://github.com/user-attachments/assets/567521c8-5f70-4770-8d98-945fa6925e4c" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
+
+# High-speed photomultiplier signal measurement system
+| <img width="890" height="823" alt="image" src="https://github.com/user-attachments/assets/cb49ca34-63d4-4d6a-93d3-dbf8402982e5" /> | <img width="857" height="798" alt="image" src="https://github.com/user-attachments/assets/fc1a1142-58fa-4493-9d24-440c1e7d0ae8" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
+
+# High-speed Time-over-Threshold (ToT) measurement system for photomultiplier signals 
+| <img width="747" height="800" alt="image" src="https://github.com/user-attachments/assets/455f2488-19c3-4641-a946-ac16209b0c07" /> |  <img width="783" height="783" alt="image" src="https://github.com/user-attachments/assets/d911df07-aac0-4204-a3de-23af7e31eba6" /> |
+|------------------------------------------------------------|-------------------------------------------------------------|
+
